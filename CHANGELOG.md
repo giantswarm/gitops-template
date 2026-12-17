@@ -154,6 +154,7 @@ Tools and CI:
 - CI calls the shared `gitops-validate` workflow of `giantswarm/github-workflows`, pinned to a commit SHA, and works
   on pull requests from forks.
 - The example clusters' names fit `release-aws`'s 20-character limit, such as `hello-app-prod-usw`.
+- Update gsoci.azurecr.io/charts/giantswarm/flux-app to v1.13.0 (giantswarm/gitops-template#444)
 
 ### Removed
 
