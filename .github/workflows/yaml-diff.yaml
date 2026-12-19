@@ -11,4 +11,4 @@ jobs:
   # On a pull request from a fork, whose token is read-only, the shared workflow
   # writes the diff to the job summary instead of a comment.
   yaml-diff:
-    uses: giantswarm/github-workflows/.github/workflows/yaml-diff.yaml@509a569659467174061637dba2bc4889bafa289b # main
+    uses: giantswarm/github-workflows/.github/workflows/yaml-diff.yaml@cafbc8a33fe7125ab630392b436e38147365ae99 # main
