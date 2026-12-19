@@ -88,7 +88,7 @@ WORKLOAD_CLUSTER_VCLUSTER_NAME = "out-of-band-no-flux"
 WORKLOAD_CLUSTER_VCLUSTER_NAMESPACE = "vcluster-out-of-band-no-flux"
 VCLUSTER_CHART_REPO = "https://charts.loft.sh"
 # renovate: datasource=helm depName=vcluster registryUrl=https://charts.loft.sh
-VCLUSTER_CHART_VERSION = "0.37.6"
+VCLUSTER_CHART_VERSION = "0.38.1"
 # The vCluster's Kubernetes: the chart's default for 0.37.6, set here so it doesn't move with the
 # chart. Keep it on the Kubernetes minor version of the kind cluster and the management clusters.
 # renovate: datasource=docker depName=ghcr.io/loft-sh/kubernetes
