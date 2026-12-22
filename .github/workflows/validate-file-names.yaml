@@ -7,6 +7,6 @@ permissions: {}
 
 jobs:
   validate:
-    uses: giantswarm/github-workflows/.github/workflows/validate-file-names.yaml@cafbc8a33fe7125ab630392b436e38147365ae99 # main
+    uses: giantswarm/github-workflows/.github/workflows/validate-file-names.yaml@b3c149346bdae484a12f5bbda6d5c30d28d61fc8 # main
     permissions:
       contents: read

@@ -79,7 +79,7 @@ jobs:
   validate:
     needs: changes
     if: ${{ !cancelled() && needs.changes.outputs.scope != 'light' }}
-    uses: giantswarm/github-workflows/.github/workflows/gitops-validate.yaml@cafbc8a33fe7125ab630392b436e38147365ae99 # main
+    uses: giantswarm/github-workflows/.github/workflows/gitops-validate.yaml@b3c149346bdae484a12f5bbda6d5c30d28d61fc8 # main
     with:
       # Matches [requires] python_version in tests/ats/Pipfile.
       # renovate: datasource=python-version depName=python versioning=python
