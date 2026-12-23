@@ -38,7 +38,7 @@ spec:
   interval: 10m
   ref:
     # renovate: datasource=github-tags depName=stefanprodan/podinfo
-    tag: "7.0.0"  # TODO: the branch or tag of the team's repository that Flux applies
+    tag: "v7.1.0"  # TODO: the branch or tag of the team's repository that Flux applies
   # TODO: the team's repository. A private one needs `secretRef`, to a Secret in this namespace
   #  that this file delivers too, encrypted, see docs/tutorials/advanced/teams.md.
   url: https://github.com/stefanprodan/podinfo
